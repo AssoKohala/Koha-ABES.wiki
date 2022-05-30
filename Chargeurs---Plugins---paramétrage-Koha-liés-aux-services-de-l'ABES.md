@@ -26,6 +26,8 @@ Ce plugin permet d'importer des autorités provenant de Idref dans son catalogue
 https://github.com/biblibre/koha-plugin-idref<br>
 ### Plugin Idref Tamil
 Ce plugin permet de récupérer, dans la notice biblio, les formes contrôlées des autorités à partir de idref, sans les stocker dans Koha (gestion déportée)<br>
+## La préférence système Idref <br>
+https://doc.biblibre.com/koha/autour_de_koha/idref
 
 
 
