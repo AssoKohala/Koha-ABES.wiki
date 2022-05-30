@@ -13,3 +13,15 @@ https://github.com/abes-esr/Koha-Plugin-KohaLa-AbesWS <br>
 https://github.com/AssoKohala/Koha-Plugin-KohaLa-AbesWS <br>
 Doc : https://punktokomo.abes.fr/2022/03/22/lassociation-kohala-et-labes-une-cooperation-sous-le-signe-de-la-qualite-des-donnees/<br>
 <br>
+### Koha Check sudoc <br>
+Réalisé par Julien Sicot lorsqu'il était à Rennes 2, ce plugin permet d'examiner le statut d’une notice bibliographique par rapport à sa localisation dans le SUDOC <br>
+https://github.com/jsicot/koha-plugin-check-sudoc <br>
+<br>
+### CatLocSUDOC
+Réalisé par Olivier Crouzet pour Lyon 3, ce plugin permet de déterminer au moment de la réception s'il faut localiser ou cataloguer le document<br>
+https://github.com/oliviercrouzet/catlocsudoc<br>
+
+
+
+
+
