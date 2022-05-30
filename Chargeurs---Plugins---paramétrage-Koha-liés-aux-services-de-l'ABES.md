@@ -6,7 +6,8 @@ Doc : https://www.tamil.fr/sudoc/sudoc.html<br>
 https://git.biblibre.com/biblibre/sudoc <br>
 Doc : https://git.biblibre.com/biblibre/sudoc/src/branch/master/README.md <br>
 <br>
-## Plugin KohaLa Abes WS 
+## Plugins <br>
+### KohaLa Abes WS <br>
 Ce plugin permet de lancer des contrôles qualité dans l'interface de Koha sur les documents sur lesquels on est localisé :
 https://github.com/abes-esr/Koha-Plugin-KohaLa-AbesWS <br>
 https://github.com/AssoKohala/Koha-Plugin-KohaLa-AbesWS <br>
